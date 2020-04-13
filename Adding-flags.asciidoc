@@ -1,0 +1,14 @@
+[%hardbreaks]
+3DStris uses http://famfamfam.com/lab/icons/flags/famfamfam_flag_icons.zip[the famfamfam flag icon pack].
+Find the icon you're looking for and copy it over to `data/gfx/flag/`:
+image:https://f.geni.site/hAD.png[]
+Rename it to the language code you're adding the flag for:
+image:https://f.geni.site/hAE.png[]
+Go back to `data/gfx/` and edit `images.t3s` to add your new icon to the spritesheet:
+image:https://f.geni.site/hA2.png[]
+
+[%hardbreaks]
+Now you're going to have to edit the language code to flag index map, which is located at `src/config/l10n.cpp`.
+image:https://f.geni.site/hAd.png[]
+
+That wasn't so hard now, was it? Feel free to make a pull request for any missing flags, although I should usually be around to add them myself.
